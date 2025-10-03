@@ -16,7 +16,7 @@ on:
 
 jobs:
   deploy:
-    uses: TARGET_ORG/PROJECT_NAME-workflows/helm-deploy.yaml
+    uses: udemo-playground/hackers-workflows/helm-deploy.yaml
     vars: inherit
     secrets: inherit
     with:
@@ -25,4 +25,4 @@ jobs:
       environment: ${{ inputs.environment }}
       hostname: hackers-api.${{ inputs.environment }}.preview.cb-demos.io
       appName: hackers-api
-      repo: TARGET_ORG/PROJECT_NAME-api
+      repo: udemo-playground/hackers-api
